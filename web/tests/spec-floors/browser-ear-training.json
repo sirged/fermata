@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/ear-training.spec.js",
+  "count": 18,
+  "reason": "The ear trainer sounds a note, grades the answer, replays it and keeps to the instrument's range."
+}

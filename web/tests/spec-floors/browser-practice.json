@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/practice.spec.js",
+  "count": 46,
+  "reason": "The practice screen shows days, weeks, goals and sessions, and keeps sessions it couldn't save."
+}

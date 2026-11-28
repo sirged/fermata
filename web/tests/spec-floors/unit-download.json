@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/download.spec.js",
+  "count": 1,
+  "reason": "A saved file's link is clicked once and its URL kept until the download starts."
+}

@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/metronome.spec.js",
+  "count": 42,
+  "reason": "Metronome tempo is clamped to its range and resolved for each mode and meter."
+}

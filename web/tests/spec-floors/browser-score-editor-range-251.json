@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-editor-range-251.spec.js",
+  "count": 12,
+  "reason": "Shift-arrow selects a run of notes within a voice, and edits apply to the run."
+}

@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/pdf-spread.spec.js",
+  "count": 18,
+  "reason": "A wide PDF pane shows a two-page spread and honours turns made before it is ready."
+}

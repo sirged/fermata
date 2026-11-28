@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/play-tab.spec.js",
+  "count": 18,
+  "reason": "The Play tab's facts strip, readout, transport, count-in, loops and compact layout work."
+}

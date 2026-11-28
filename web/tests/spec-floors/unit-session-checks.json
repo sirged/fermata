@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/session-checks.spec.js",
+  "count": 12,
+  "reason": "Practice sessions the timer couldn't fully see are asked about before storing."
+}

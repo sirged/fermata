@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/precompress.spec.js",
+  "count": 2,
+  "reason": "The build precompresses text files only when it helps, and lists their hashes."
+}

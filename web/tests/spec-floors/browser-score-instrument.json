@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-instrument.spec.js",
+  "count": 5,
+  "reason": "A score's chosen instrument is kept and used when transcribing, without losing source edits."
+}

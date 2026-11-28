@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/fret-weak-spots.spec.js",
+  "count": 3,
+  "reason": "The weak-spots panel groups misses by position and says when the record is cut short."
+}

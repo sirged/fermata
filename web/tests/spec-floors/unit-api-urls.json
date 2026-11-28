@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/api-urls.spec.js",
+  "count": 5,
+  "reason": "Score API URLs, query strings, JSON writes and refusal errors are built one way."
+}

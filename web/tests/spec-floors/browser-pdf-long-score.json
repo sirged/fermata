@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/pdf-long-score.spec.js",
+  "count": 4,
+  "reason": "A long PDF opens on the saved page, follows scrolling and gives back far canvases."
+}

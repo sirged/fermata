@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/format.spec.js",
+  "count": 4,
+  "reason": "Counts, the running clock, bar spans and lists read the same on every screen."
+}

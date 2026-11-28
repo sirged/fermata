@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/data-portability.spec.js",
+  "count": 8,
+  "reason": "Library export downloads a real archive, and import previews and restores what it holds."
+}

@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/run-browser-tests.spec.js",
+  "count": 1,
+  "reason": "The browser runner passes a multi-word --grep through whole and keeps its own reporters."
+}

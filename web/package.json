@@ -1,0 +1,28 @@
+{
+  "name": "fermata-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/check-assets.mjs && node scripts/check-warning-patterns.mjs && node scripts/check-colours.mjs && node scripts/precompress.mjs",
+    "preview": "vite preview",
+    "test:browser": "node scripts/run-browser-tests.mjs",
+    "check": "svelte-check --fail-on-warnings"
+  },
+  "devDependencies": {
+    "@coderline/alphatab-vite": "~1.9.0",
+    "@playwright/test": "^1.65.1",
+    "@sveltejs/vite-plugin-svelte": "^7.3.2",
+    "svelte": "^5.59.1",
+    "svelte-check": "4.7.8",
+    "typescript": "6.0.3",
+    "vite": "^8.3.8"
+  },
+  "dependencies": {
+    "@coderline/alphatab": "~1.9.0",
+    "@fontsource-variable/figtree": "^5.3.0",
+    "@fontsource-variable/fraunces": "^5.3.0",
+    "pdfjs-dist": "^6.5.438"
+  }
+}

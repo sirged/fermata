@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/compressed-build.spec.js",
+  "count": 2,
+  "reason": "The built app is served, with compressed copies to browsers that ask for them."
+}

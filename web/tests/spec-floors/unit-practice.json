@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/practice.spec.js",
+  "count": 43,
+  "reason": "Practice days and weeks fall on the right dates under either week start."
+}

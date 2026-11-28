@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/viewer-basics.spec.js",
+  "count": 6,
+  "reason": "The PDF reader inverts and turns pages by key, stopping at either end."
+}

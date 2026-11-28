@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/check-colours.spec.js",
+  "count": 6,
+  "reason": "The raw-colour check flags colours outside the tokens and holds allowlisted files to their counts."
+}

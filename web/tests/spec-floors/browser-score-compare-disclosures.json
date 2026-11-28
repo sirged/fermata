@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-compare-disclosures.spec.js",
+  "count": 18,
+  "reason": "The compare view lists each non-zero transcription disclosure with its bars."
+}

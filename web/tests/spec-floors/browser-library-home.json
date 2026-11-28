@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/library-home.spec.js",
+  "count": 19,
+  "reason": "The library home searches, counts with its chips and opens pieces from the detail pane."
+}

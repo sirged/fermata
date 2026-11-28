@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-compare-warnings.spec.js",
+  "count": 19,
+  "reason": "The compare view summarises transcription warnings with the bar count and confidence."
+}

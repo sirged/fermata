@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/navigation.spec.js",
+  "count": 20,
+  "reason": "Repeats and jumps in a score reach playback in the order the document names."
+}

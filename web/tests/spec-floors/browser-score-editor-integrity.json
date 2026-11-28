@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-editor-integrity.spec.js",
+  "count": 23,
+  "reason": "Editor edits keep note timing, ties, chords and the document consistent with the render."
+}

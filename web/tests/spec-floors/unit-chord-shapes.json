@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/chord-shapes.spec.js",
+  "count": 18,
+  "reason": "Chord shapes are offered only for tunings they fit, including capo and dropped tunings."
+}

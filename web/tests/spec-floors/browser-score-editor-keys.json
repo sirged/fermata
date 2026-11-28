@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-editor-keys.spec.js",
+  "count": 6,
+  "reason": "The editor, not the PDF, owns the keys while it is on, including undo, redo and delete."
+}

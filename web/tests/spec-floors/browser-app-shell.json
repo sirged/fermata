@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/app-shell.spec.js",
+  "count": 12,
+  "reason": "The nav, the phone bottom bar and the session question lay out and work as a player sees them."
+}

@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/out-of-band-check.spec.js",
+  "count": 20,
+  "reason": "The test lint flags reads made straight after a click without a barrier."
+}

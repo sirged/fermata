@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/proof-queue.spec.js",
+  "count": 4,
+  "reason": "The Proof queue counts and lists the pieces to check and opens each where it's needed."
+}

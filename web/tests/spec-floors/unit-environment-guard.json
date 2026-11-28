@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/environment-guard.spec.js",
+  "count": 1,
+  "reason": "The profile check degrades safely when the renderer can't be probed."
+}

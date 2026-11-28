@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/lazy-loading.spec.js",
+  "count": 5,
+  "reason": "Screens, sounds and the folio's parts load on demand, and a chunk that won't load offers a working reload."
+}

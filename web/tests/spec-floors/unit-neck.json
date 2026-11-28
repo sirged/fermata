@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/neck.spec.js",
+  "count": 17,
+  "reason": "The neck model numbers, tunes and spells every string and fret correctly."
+}

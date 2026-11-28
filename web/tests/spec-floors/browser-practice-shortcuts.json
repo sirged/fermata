@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/practice-shortcuts.spec.js",
+  "count": 35,
+  "reason": "Practice keyboard shortcuts drive playback, loop, speed, metronome, count-in and theme."
+}

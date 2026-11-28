@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/proof-questions.spec.js",
+  "count": 31,
+  "reason": "Every proof issue kind gets one plain question naming its bar."
+}

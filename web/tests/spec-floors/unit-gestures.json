@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/gestures.spec.js",
+  "count": 10,
+  "reason": "A stroke counts as a swipe only when it is quick, long, level and not zoomed."
+}

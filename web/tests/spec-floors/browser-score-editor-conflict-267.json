@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-editor-conflict-267.spec.js",
+  "count": 5,
+  "reason": "Two pages editing one score are told of each other's saves and can reload what is stored."
+}

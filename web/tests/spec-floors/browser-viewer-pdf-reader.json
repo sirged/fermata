@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/viewer-pdf-reader.spec.js",
+  "count": 12,
+  "reason": "The PDF reader keeps the right document and page, and its stand follows the look."
+}

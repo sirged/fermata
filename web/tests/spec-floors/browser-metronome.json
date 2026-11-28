@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/metronome.spec.js",
+  "count": 12,
+  "reason": "The metronome clicks at the shown rate with the right accents in every meter and mode."
+}

@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/version.spec.js",
+  "count": 2,
+  "reason": "The build version is on screen from the first layout."
+}

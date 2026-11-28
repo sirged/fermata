@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-editor-fuzz-189.spec.js",
+  "count": 18,
+  "reason": "Seeded random edits keep the editor's model and render identical, and the audit catches drift."
+}

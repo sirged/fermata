@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-editor-rest-238.spec.js",
+  "count": 6,
+  "reason": "The editor steps onto rests and turns a selected rest into a note."
+}

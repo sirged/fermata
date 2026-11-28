@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-editor-rhythm-183.spec.js",
+  "count": 6,
+  "reason": "The editor writes dotted durations and ties that round-trip and keep bars summing."
+}

@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/fretboard-trainer.spec.js",
+  "count": 27,
+  "reason": "The fretboard trainer draws a real neck, asks and grades positions, and keeps to the chosen scope."
+}

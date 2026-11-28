@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/guitar-pro-import.spec.js",
+  "count": 1,
+  "reason": "A real Guitar Pro file loads through the importer with the right bars, notes and tuning."
+}

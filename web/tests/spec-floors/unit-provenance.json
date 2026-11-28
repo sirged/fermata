@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/provenance.spec.js",
+  "count": 8,
+  "reason": "Transcription provenance separates what was read from what was assumed."
+}

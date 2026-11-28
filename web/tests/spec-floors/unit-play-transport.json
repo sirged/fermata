@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/play-transport.spec.js",
+  "count": 8,
+  "reason": "The Play transport steps speed, words its readout and climbs its tempo ladder."
+}

@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/touch-loop.spec.js",
+  "count": 18,
+  "reason": "A long press and drag on the staff sets a loop, and touches on controls arm nothing."
+}

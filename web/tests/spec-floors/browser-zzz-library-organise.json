@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/zzz-library-organise.spec.js",
+  "count": 14,
+  "reason": "Moves are previewed, folders rename with their scores, and deletes go to the trash and back."
+}

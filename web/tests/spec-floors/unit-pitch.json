@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/pitch.spec.js",
+  "count": 32,
+  "reason": "Pitch frequencies pivot on concert A with equal-tempered steps."
+}

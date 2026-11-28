@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/design-tokens.spec.js",
+  "count": 6,
+  "reason": "Theme tokens resolve to real colours, and each staff theme paints the score and its swatches."
+}

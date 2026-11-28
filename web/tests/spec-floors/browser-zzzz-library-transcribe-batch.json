@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/zzzz-library-transcribe-batch.spec.js",
+  "count": 6,
+  "reason": "A bulk transcribe pass shows live progress and carries on after the dialog closes."
+}

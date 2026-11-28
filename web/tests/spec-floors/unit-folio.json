@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/folio.spec.js",
+  "count": 6,
+  "reason": "Score tab URLs name their tab, and each kind of file gets the tabs it supports."
+}

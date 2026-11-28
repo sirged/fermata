@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/scope-presets.spec.js",
+  "count": 9,
+  "reason": "A saved drill scope is shared between drills, restored, and recorded on the practice it scoped."
+}

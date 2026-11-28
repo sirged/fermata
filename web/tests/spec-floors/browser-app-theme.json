@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/app-theme.spec.js",
+  "count": 6,
+  "reason": "The two looks are offered, saved on the account and applied before the app paints."
+}

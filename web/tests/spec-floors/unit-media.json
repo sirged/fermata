@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/media.spec.js",
+  "count": 1,
+  "reason": "A refetching effect runs once, after the last change of a burst."
+}

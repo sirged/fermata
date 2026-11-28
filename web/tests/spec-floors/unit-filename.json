@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/filename.spec.js",
+  "count": 7,
+  "reason": "Download filenames are stripped of reserved characters and bounded in length."
+}

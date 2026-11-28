@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/constraints.spec.js",
+  "count": 24,
+  "reason": "Drill scope filters narrow the pool to the chosen strings and frets."
+}

@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/zzzz-score-progress.spec.js",
+  "count": 12,
+  "reason": "A score's progress page states the record and draws tempo points in order."
+}

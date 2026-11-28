@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/identity.spec.js",
+  "count": 3,
+  "reason": "The signed-in name is shown only when reverse-proxy auth vouches for one."
+}

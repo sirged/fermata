@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-editor-native-262.spec.js",
+  "count": 9,
+  "reason": "Edits to a native MusicXML score save as rows, survive a reload and never touch the file."
+}

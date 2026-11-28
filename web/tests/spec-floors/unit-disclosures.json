@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/disclosures.spec.js",
+  "count": 12,
+  "reason": "Transcription disclosures show a row per non-zero counter, with its bars."
+}

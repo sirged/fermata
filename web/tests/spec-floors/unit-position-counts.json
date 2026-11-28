@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/position-counts.spec.js",
+  "count": 10,
+  "reason": "Weak-spot positions are counted, grouped and ordered stably."
+}

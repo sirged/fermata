@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/viewer-practice.spec.js",
+  "count": 18,
+  "reason": "The practice timer stores sessions, and the session panel adds detail to the right one."
+}

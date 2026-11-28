@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-multi-part.spec.js",
+  "count": 2,
+  "reason": "A multi-part score draws every part and names each one."
+}

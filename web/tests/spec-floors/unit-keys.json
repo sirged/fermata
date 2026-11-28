@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/keys.spec.js",
+  "count": 2,
+  "reason": "Single-key shortcuts leave fields being typed into and modified keys alone."
+}

@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/proof-desk.spec.js",
+  "count": 13,
+  "reason": "The proof desk picks bars to check, their neighbours and the groups one answer settles."
+}

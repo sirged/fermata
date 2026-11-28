@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-editor-voices-182.spec.js",
+  "count": 5,
+  "reason": "Moving a note between voices keeps its onset and creates a new voice when needed."
+}

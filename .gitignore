@@ -1,0 +1,34 @@
+# personal sheet music library and runtime data — never committed
+library/
+# the owner's pre-upgrade copies of config/
+config-backup-*/
+config/
+*.pdf
+*.zip
+
+# ...except the engraved test fixtures (engrave_fixtures.py builds them).
+!server/tests/fixtures/engraved/*.pdf
+
+# python
+__pycache__/
+*.pyc
+.venv/
+dist/
+*.egg-info/
+
+# node / frontend
+node_modules
+web/dist/
+web/public/font/
+web/public/soundfont/
+# left behind by older checkouts that copied the runtime assets by hand
+web/public/alphatab/
+
+# browser test output (traces on failure, the html report)
+web/test-results/
+web/playwright-report/
+web/blob-report/
+
+# editors / os
+.DS_Store
+Thumbs.db

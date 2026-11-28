@@ -1,0 +1,429 @@
+/* Design tokens in three tiers, each built only from the one before: primitives
+   (--palette-*, named only here), semantic tokens per data-theme, component
+   tokens. The default --bg is repeated in index.html and the manifest. */
+
+/* ---------------------------------------------------------------- tier 1 */
+
+/* Named by family, then CIE L*. Near-duplicates are kept where merging would
+   change a pixel; alpha variants stay exact rgba() so they round the same. */
+:root {
+  /* Smoke: the practice room's near-blacks, the page and its panels. */
+  --palette-smoke-5: #14110e;
+  --palette-smoke-8: #1a1713;
+  --palette-smoke-12: #221e19;
+  --palette-smoke-16: #2c271f;
+  --palette-smoke-20: #362f25;
+  --palette-smoke-23: #3d362b;
+
+  /* Umber: the warmer, yellower near-blacks of inks and the staff. */
+  --palette-umber-5: #14110a;
+  --palette-umber-11: #241d0f;
+  /* Near-duplicate of umber-11: only the page's top glow. */
+  --palette-umber-12: #241e12;
+  --palette-umber-29: #4a4438;
+
+  /* Stone: the warm greys between. 40 and 42 are near-duplicates (a cover
+     glyph, the staff's soft ink); 45 and 57 outline a control. */
+  --palette-stone-40: #6b5d3f;
+  --palette-stone-42: #6f6045;
+  --palette-stone-43: #6b6558;
+  --palette-stone-45: #756a5b;
+  --palette-stone-57: #928674;
+  --palette-stone-60: #9a907e;
+  --palette-stone-62: #9a9488;
+  --palette-stone-67: #b3a284;
+  --palette-stone-74: #bfb4a0;
+  --palette-stone-79: #c9c3b3;
+
+  /* Cream and ivory: ink on the dark page, and paper. Ivory is the cooler,
+     greyer near-duplicate of cream-96. */
+  --palette-cream-94: #f3ecde;
+  --palette-cream-96: #f7f2e6;
+  --palette-ivory-96: #f5f3ea;
+
+  /* Linen: the paper theme's page, panels and rules. 74 is a near-duplicate
+     of stone-74, a rule on paper rather than ink on the dark. */
+  --palette-linen-74: #c2b5a0;
+  --palette-linen-85: #dcd2c1;
+  --palette-linen-88: #e4dccc;
+  --palette-linen-91: #ebe4d7;
+  --palette-linen-95: #f4efe6;
+  --palette-linen-98: #fbf8f2;
+  --palette-linen-99: #fdfbf6;
+
+  /* Walnut: the paper theme's inks. */
+  --palette-walnut-10: #1f1b16;
+  --palette-walnut-30: #4d463d;
+  --palette-walnut-40: #675e52;
+  --palette-walnut-45: #73695d;
+
+  /* Brass: the practice accent. Amber is its warning-coloured near-relative. */
+  --palette-brass-47: #8a6a24;
+  --palette-brass-69: #c9a45c;
+  --palette-brass-80: #e6c377;
+  --palette-amber-42: #8a5a10;
+  --palette-amber-76: #e8b45c;
+
+  /* Terracotta: the paper accent. */
+  --palette-terracotta-36: #8f3a20;
+  --palette-terracotta-42: #a4472a;
+  --palette-terracotta-78: #e0b9a6;
+  --palette-terracotta-91: #f3e3d8;
+
+  /* Clay and crimson: something went wrong, on the dark and on paper. */
+  --palette-clay-58: #ce7062;
+  --palette-crimson-38: #a8262b;
+
+  /* Bar status, each paired with a shape wherever it is drawn. */
+  --palette-apricot-69: #ea9458;
+  --palette-sky-72: #86b4ea;
+  --palette-sage-76: #93c983;
+  --palette-slate-37: #3b5878;
+  --palette-moss-42: #4a6a45;
+
+  --palette-white: #ffffff;
+  --palette-black: #000000;
+
+  /* Alpha variants. */
+  --palette-umber-3-a72: rgba(12, 10, 7, 0.72);
+  --palette-umber-6-a35: rgba(22, 19, 14, 0.35);
+  --palette-umber-6-a65: rgba(22, 19, 14, 0.65);
+  --palette-umber-6-a75: rgba(22, 19, 14, 0.75);
+  --palette-umber-6-a82: rgba(22, 19, 14, 0.82);
+  --palette-umber-10-a92: rgba(32, 27, 19, 0.92);
+  --palette-smoke-5-a94: rgba(20, 17, 14, 0.94);
+  --palette-cream-92-a70: rgba(240, 232, 214, 0.7);
+  /* A near-duplicate of brass-69 (200,160,70 against 201,164,92), seen only
+     at these two opacities. */
+  --palette-brass-68-a16: rgba(200, 160, 70, 0.16);
+  --palette-brass-68-a30: rgba(200, 160, 70, 0.3);
+  --palette-brass-69-a13: rgba(201, 164, 92, 0.13);
+  --palette-brass-69-a40: rgba(201, 164, 92, 0.4);
+  --palette-amber-76-a06: rgba(232, 180, 92, 0.06);
+  --palette-amber-76-a07: rgba(232, 180, 92, 0.07);
+  --palette-amber-76-a08: rgba(232, 180, 92, 0.08);
+  --palette-amber-76-a40: rgba(232, 180, 92, 0.4);
+  --palette-amber-76-a45: rgba(232, 180, 92, 0.45);
+  --palette-amber-76-a50: rgba(232, 180, 92, 0.5);
+  --palette-amber-76-a55: rgba(232, 180, 92, 0.55);
+  --palette-amber-42-a10: rgba(138, 90, 16, 0.1);
+  --palette-amber-42-a45: rgba(138, 90, 16, 0.45);
+  /* The wash keeps the slightly darker clay it was made with. */
+  --palette-clay-56-a12: rgba(201, 106, 92, 0.12);
+  --palette-crimson-38-a10: rgba(168, 38, 43, 0.1);
+  --palette-terracotta-42-a14: rgba(164, 71, 42, 0.14);
+  --palette-terracotta-42-a28: rgba(164, 71, 42, 0.28);
+  --palette-apricot-69-a16: rgba(234, 148, 88, 0.16);
+  --palette-linen-98-a65: rgba(251, 248, 242, 0.65);
+  --palette-linen-98-a92: rgba(251, 248, 242, 0.92);
+  --palette-linen-98-a94: rgba(251, 248, 242, 0.94);
+  --palette-walnut-10-a05: rgba(31, 27, 22, 0.05);
+  --palette-walnut-10-a40: rgba(31, 27, 22, 0.4);
+  --palette-walnut-10-a55: rgba(31, 27, 22, 0.55);
+  /* The paper theme's shadows: a brown, not a black, so they read as paper
+     lifting off paper rather than a hole. */
+  --palette-bark-18-a35: rgba(60, 40, 20, 0.35);
+  --palette-bark-18-a45: rgba(60, 40, 20, 0.45);
+  --palette-black-a25: rgba(0, 0, 0, 0.25);
+  --palette-black-a35: rgba(0, 0, 0, 0.35);
+  --palette-black-a45: rgba(0, 0, 0, 0.45);
+  --palette-black-a50: rgba(0, 0, 0, 0.5);
+  --palette-black-a55: rgba(0, 0, 0, 0.55);
+  --palette-black-a80: rgba(0, 0, 0, 0.8);
+}
+
+/* ---------------------------------------------------------------- tier 2 */
+
+/* The scales: the same in every theme. */
+:root {
+  --font-display: "Fraunces Variable", Georgia, serif;
+  --font-ui: "Figtree Variable", "Segoe UI", sans-serif;
+
+  /* Type: Fraunces for titles, Figtree for the rest; readouts in tabular
+     figures, so a ticking number doesn't shuffle the text around it. */
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-md: 15px;
+  --text-lg: 17px;
+  --text-xl: 20px;
+  --text-2xl: 26px;
+  --text-3xl: 32px;
+  --text-4xl: 40px;
+  --readout-sm: 22px;
+  --readout-md: 26px;
+  --readout-lg: 32px;
+  --leading-tight: 1.15;
+  --leading-ui: 1.4;
+  --leading-body: 1.5;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --figures-readout: tabular-nums lining-nums;
+  --tracking-overline: 0.14em;
+
+  /* Spacing, on a 4px grid. */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 48px;
+  --space-10: 64px;
+
+  /* Touch targets: 48 for anything pressed often, 64 for transport, 80 for
+     Play on a music stand. */
+  --target-sm: 40px;
+  --target-md: 48px;
+  --target-lg: 64px;
+  --target-xl: 80px;
+
+  /* The app shell's own measures (lib/AppShell.svelte). */
+  --nav-rail-width: 88px;
+  --nav-bar-height: 64px;
+}
+
+/* practice, the default theme. A new theme is a [data-theme] block below that
+   sets only what differs. */
+:root,
+[data-theme="practice"] {
+  /* The single radius most screens use; the tiers below are for new parts. */
+  --radius: 10px;
+  --radius-xs: 5px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 999px;
+
+  /* The page and its panels, darkest first. */
+  --bg: var(--palette-smoke-5);
+  /* The warm glow at the top of the page background. */
+  --bg-glow: var(--palette-umber-12);
+  --bg-raised: var(--palette-smoke-8);
+  --surface: var(--palette-smoke-12);
+  /* A tag, a filled well: one step up from a surface. */
+  --surface-strong: var(--palette-smoke-16);
+  /* The chosen option of a segmented control. */
+  --surface-active: var(--palette-smoke-20);
+  /* A bar along the edge of the screen, over whatever scrolls under it. */
+  --bar-bg: var(--palette-smoke-5-a94);
+  /* Borders of panels and cards, and the quieter rule between rows. */
+  --line: var(--palette-smoke-23);
+  --line-soft: var(--palette-smoke-16);
+  /* A field's or button's outline: 3:1 against the page and panels. */
+  --control-line: var(--palette-stone-45);
+
+  /* Text. */
+  --ink: var(--palette-cream-94);
+  --ink-dim: var(--palette-stone-74);
+  /* Third-level text: a count beside a label, an inactive nav label. */
+  --ink-muted: var(--palette-stone-60);
+  /* Ink at rest over a cover image, such as an unset favourite star. */
+  --ink-faint: var(--palette-cream-92-a70);
+  /* Text on a brass fill: a primary button, a toggle that is on. */
+  --ink-on-brass: var(--palette-umber-11);
+
+  /* The accent, kept for the next action: Resume, Open, Looks right. */
+  --brass: var(--palette-brass-69);
+  --brass-bright: var(--palette-brass-80);
+  --brass-wash: var(--palette-brass-69-a13);
+  --brass-line: var(--palette-brass-69-a40);
+  /* A selected note in the editor, and the anchor of a selection. */
+  --selection-wash: var(--palette-brass-68-a16);
+  --selection-wash-strong: var(--palette-brass-68-a30);
+
+  /* A score's cover sheet, and the glyph on one with no cover image. */
+  --paper: var(--palette-cream-96);
+  --paper-ink-soft: var(--palette-stone-40);
+  /* Behind a PDF page. The dark stand inverts with a filter, not this. */
+  --pdf-page: var(--palette-white);
+
+  /* Something to notice where nothing is broken. The strengths are kept apart
+     because merging them would shift a pixel. */
+  --caution: var(--palette-amber-76);
+  --caution-line-faint: var(--palette-amber-76-a40);
+  --caution-line-soft: var(--palette-amber-76-a45);
+  --caution-line: var(--palette-amber-76-a50);
+  --caution-line-strong: var(--palette-amber-76-a55);
+  --caution-wash-faint: var(--palette-amber-76-a06);
+  --caution-wash-soft: var(--palette-amber-76-a07);
+  --caution-wash: var(--palette-amber-76-a08);
+
+  /* Something went wrong. */
+  --danger: var(--palette-clay-58);
+  --danger-wash: var(--palette-clay-56-a12);
+
+  /* A bar's review status, always paired with a shape (lib/ui/bar-status.js). */
+  --status-unchecked: var(--palette-stone-60);
+  --status-to-check: var(--palette-apricot-69);
+  --status-fixed: var(--palette-sky-72);
+  --status-confirmed: var(--palette-sage-76);
+  /* Behind a bar that is still to check, in a strip of bars. */
+  --status-to-check-wash: var(--palette-apricot-69-a16);
+
+  /* Layers over the page. */
+  --scrim: var(--palette-umber-3-a72);
+  --veil: var(--palette-umber-6-a35);
+  --hud-bg: var(--palette-umber-10-a92);
+  /* A label sitting on a cover image. */
+  --badge-bg-soft: var(--palette-umber-6-a65);
+  --badge-bg: var(--palette-umber-6-a75);
+  --badge-bg-strong: var(--palette-umber-6-a82);
+
+  /* Shadows. */
+  --shadow-sheet: 0 2px 4px var(--palette-black-a50), 0 10px 24px var(--palette-black-a35);
+  --shadow-sheet-lifted: 0 4px 8px var(--palette-black-a50), 0 18px 36px var(--palette-black-a45);
+  --shadow-paper: 0 4px 24px var(--palette-black-a55);
+  --shadow-paper-dark: 0 4px 24px var(--palette-black-a80);
+  --shadow-popover: 0 6px 24px var(--palette-black-a25);
+  /* A popover over the staff's paper, darker so it lifts off a light page. */
+  --shadow-popover-strong: 0 6px 24px var(--palette-black-a45);
+
+  /* The staff palettes, the same in every app theme. The renderer parses only
+     hex or comma rgb()/rgba(); anything else falls back to score-themes.js. */
+  --score-surface: var(--palette-cream-96);
+  --score-ink: var(--palette-umber-11);
+  --score-ink-soft: var(--palette-stone-42);
+  --score-line: var(--palette-stone-67);
+  --score-accent: var(--palette-brass-47);
+
+  /* noir: true black with near-white ink, for maximum contrast. */
+  --score-noir-surface: var(--palette-black);
+  --score-noir-ink: var(--palette-ivory-96);
+  --score-noir-ink-soft: var(--palette-stone-62);
+  --score-noir-line: var(--palette-umber-29);
+  --score-noir-accent: var(--palette-brass-80);
+
+  /* print: black ink on white, most legible under harsh light. */
+  --score-print-surface: var(--palette-white);
+  --score-print-ink: var(--palette-umber-5);
+  --score-print-ink-soft: var(--palette-stone-43);
+  --score-print-line: var(--palette-stone-79);
+  --score-print-accent: var(--palette-brass-47);
+}
+
+/* paper: only what differs from practice. */
+[data-theme="paper"] {
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 14px;
+
+  --bg: var(--palette-linen-95);
+  --bg-glow: var(--palette-linen-98);
+  --bg-raised: var(--palette-linen-98);
+  --surface: var(--palette-linen-99);
+  --surface-strong: var(--palette-linen-88);
+  --surface-active: var(--palette-linen-91);
+  --bar-bg: var(--palette-linen-98-a94);
+  --line: var(--palette-linen-74);
+  --line-soft: var(--palette-linen-85);
+  --control-line: var(--palette-stone-57);
+
+  --ink: var(--palette-walnut-10);
+  --ink-dim: var(--palette-walnut-30);
+  --ink-muted: var(--palette-walnut-40);
+  --ink-on-brass: var(--palette-linen-99);
+
+  --brass: var(--palette-terracotta-42);
+  --brass-bright: var(--palette-terracotta-36);
+  --brass-wash: var(--palette-terracotta-91);
+  --brass-line: var(--palette-terracotta-78);
+  --selection-wash: var(--palette-terracotta-42-a14);
+  --selection-wash-strong: var(--palette-terracotta-42-a28);
+
+  /* One strength each: the dark theme's close steps don't show on paper. */
+  --caution: var(--palette-amber-42);
+  --caution-line-faint: var(--palette-amber-42-a45);
+  --caution-line-soft: var(--palette-amber-42-a45);
+  --caution-line: var(--palette-amber-42-a45);
+  --caution-line-strong: var(--palette-amber-42-a45);
+  --caution-wash-faint: var(--palette-amber-42-a10);
+  --caution-wash-soft: var(--palette-amber-42-a10);
+  --caution-wash: var(--palette-amber-42-a10);
+
+  --danger: var(--palette-crimson-38);
+  --danger-wash: var(--palette-crimson-38-a10);
+
+  --status-unchecked: var(--palette-walnut-45);
+  --status-to-check: var(--palette-terracotta-42);
+  --status-fixed: var(--palette-slate-37);
+  --status-confirmed: var(--palette-moss-42);
+  --status-to-check-wash: var(--palette-terracotta-91);
+
+  --scrim: var(--palette-walnut-10-a40);
+  --veil: var(--palette-linen-98-a65);
+  --hud-bg: var(--palette-linen-98-a92);
+  /* Labels on a cover go light, so the accent ink on them still reads. */
+  --badge-bg-soft: var(--palette-linen-98-a65);
+  --badge-bg: var(--palette-linen-98-a92);
+  --badge-bg-strong: var(--palette-linen-98-a94);
+  --ink-faint: var(--palette-walnut-10-a55);
+
+  --shadow-sheet: 0 1px 0 var(--palette-walnut-10-a05), 0 6px 16px -10px var(--palette-bark-18-a35);
+  --shadow-sheet-lifted: 0 1px 0 var(--palette-walnut-10-a05), 0 18px 40px -18px var(--palette-bark-18-a45);
+  --shadow-paper: 0 1px 0 var(--palette-walnut-10-a05), 0 18px 40px -18px var(--palette-bark-18-a45);
+  --shadow-popover: 0 1px 0 var(--palette-walnut-10-a05), 0 18px 40px -18px var(--palette-bark-18-a45);
+  --shadow-popover-strong: 0 1px 0 var(--palette-walnut-10-a05), 0 18px 40px -18px var(--palette-bark-18-a45);
+}
+
+/* Role names. Declared on every themed element because a var() resolves where
+   it is declared: on :root alone a nested theme would inherit the outer accent. */
+:root,
+[data-theme] {
+  --accent: var(--brass);
+  --accent-strong: var(--brass-bright);
+  --accent-wash: var(--brass-wash);
+  --accent-line: var(--brass-line);
+  --ink-on-accent: var(--ink-on-brass);
+  --focus-ring: var(--brass-bright);
+}
+
+/* ---------------------------------------------------------------- tier 3 */
+
+/* A chosen chip, the chosen option of a segmented control, and the current
+   page in the nav: a brass wash in the practice room, ink on paper. */
+:root,
+[data-theme="practice"] {
+  --chip-on-bg: var(--brass-wash);
+  --chip-on-line: var(--brass-line);
+  --chip-on-ink: var(--brass-bright);
+  --segment-on-bg: var(--surface-active);
+  --segment-on-ink: var(--ink);
+  --nav-on-wash: var(--brass-wash);
+  --nav-on-icon: var(--brass-bright);
+}
+
+[data-theme="paper"] {
+  --chip-on-bg: var(--ink);
+  --chip-on-line: var(--ink);
+  --chip-on-ink: var(--bg-raised);
+  --segment-on-bg: var(--ink);
+  --segment-on-ink: var(--bg-raised);
+  --nav-on-wash: var(--brass-wash);
+  --nav-on-icon: var(--brass);
+}
+
+/* The staff's paper and cursor for data-score-theme (parchment by default),
+   declared on themed elements too so they resolve against that theme. */
+:root,
+[data-theme],
+[data-score-theme="parchment"] {
+  --staff-surface: var(--score-surface);
+  --staff-accent: var(--score-accent);
+}
+
+[data-score-theme="noir"] {
+  --staff-surface: var(--score-noir-surface);
+  --staff-accent: var(--score-noir-accent);
+}
+
+[data-score-theme="print"] {
+  --staff-surface: var(--score-print-surface);
+  --staff-accent: var(--score-print-accent);
+}

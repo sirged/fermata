@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/neck-geometry.spec.js",
+  "count": 9,
+  "reason": "Fret spacing follows a real neck and markers sit between their frets."
+}

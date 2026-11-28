@@ -1,0 +1,104 @@
+/* Global element styles. Every colour, font and radius here is a token from
+   styles/tokens.css. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 70% -10%, var(--bg-glow) 0%, transparent 60%),
+    var(--bg);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+#app {
+  height: 100%;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  margin: 0;
+}
+
+a {
+  color: var(--brass-bright);
+  text-decoration: none;
+}
+
+button,
+select,
+input {
+  font-family: var(--font-ui);
+  font-size: 14px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 7px 12px;
+}
+
+button {
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, transform 0.1s;
+}
+
+button:hover {
+  border-color: var(--brass);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+button.primary {
+  background: var(--brass);
+  border-color: var(--brass);
+  color: var(--ink-on-brass);
+  font-weight: 600;
+}
+
+button.primary:hover {
+  background: var(--brass-bright);
+}
+
+/* A field is found by its outline alone, so it needs 3:1 against the page
+   (WCAG 1.4.11). */
+input,
+select,
+textarea {
+  border-color: var(--control-line);
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--brass);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}

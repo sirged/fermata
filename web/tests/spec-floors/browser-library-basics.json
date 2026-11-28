@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/library-basics.spec.js",
+  "count": 9,
+  "reason": "Library search, favourites and tags work against the real build and survive a reload."
+}

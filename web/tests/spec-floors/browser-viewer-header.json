@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/viewer-header.spec.js",
+  "count": 6,
+  "reason": "The score header shows the open score's data and says when an edit is refused."
+}

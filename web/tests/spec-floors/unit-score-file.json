@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/score-file.spec.js",
+  "count": 1,
+  "reason": "A file that won't load is worded plainly, without a status code."
+}

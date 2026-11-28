@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/chords.spec.js",
+  "count": 33,
+  "reason": "Chord presets and pools hold exactly the shapes and keys they promise."
+}

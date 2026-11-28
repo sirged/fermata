@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/proof-desk.spec.js",
+  "count": 20,
+  "reason": "The proof desk shows each bar to check over its reading and records the answers."
+}

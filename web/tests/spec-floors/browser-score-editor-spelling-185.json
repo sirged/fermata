@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-editor-spelling-185.spec.js",
+  "count": 7,
+  "reason": "The editor spells recomputed pitches for the key, carrying accidentals within the bar."
+}

@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/pdf-swipe.spec.js",
+  "count": 8,
+  "reason": "Swipes turn PDF pages, edge and control strokes don't, and a zoomed page pans instead."
+}

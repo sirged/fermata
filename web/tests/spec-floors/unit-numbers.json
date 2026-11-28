@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/numbers.spec.js",
+  "count": 3,
+  "reason": "Form numbers coerce to whole counts, unset or a positive modulo."
+}

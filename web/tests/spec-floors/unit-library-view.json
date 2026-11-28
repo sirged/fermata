@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/library-view.spec.js",
+  "count": 14,
+  "reason": "Library cards word proof status, file kind and last-played day as a player reads them."
+}

@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/download-midi.spec.js",
+  "count": 2,
+  "reason": "Download MIDI saves a real file matching the render, and is off for a score that can't render."
+}

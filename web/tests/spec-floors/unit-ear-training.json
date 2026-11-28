@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/ear-training.spec.js",
+  "count": 19,
+  "reason": "The ear trainer's range follows the instrument and capo."
+}

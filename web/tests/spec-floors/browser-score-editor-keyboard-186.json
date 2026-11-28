@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-editor-keyboard-186.spec.js",
+  "count": 9,
+  "reason": "The editor's arrow keys move the selection and typed digits set frets."
+}

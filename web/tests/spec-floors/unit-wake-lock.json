@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/wake-lock.spec.js",
+  "count": 3,
+  "reason": "The screen stays awake while held, again after the page returns, and is let go on release."
+}

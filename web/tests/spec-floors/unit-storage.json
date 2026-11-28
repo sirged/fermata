@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/storage.spec.js",
+  "count": 3,
+  "reason": "Device preferences read back as kept, and refused storage never throws."
+}

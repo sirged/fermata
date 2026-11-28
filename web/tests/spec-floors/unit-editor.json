@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/editor.spec.js",
+  "count": 23,
+  "reason": "Editor pitch maths converts between spelled pitches and MIDI numbers."
+}

@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/proof-marks.spec.js",
+  "count": 9,
+  "reason": "Bars to check are marked on the staff, and answering one settles its mark and progress."
+}

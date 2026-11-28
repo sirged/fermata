@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-editor-session.spec.js",
+  "count": 17,
+  "reason": "Leaving the editor with unsaved edits asks first, and each answer does what it says."
+}

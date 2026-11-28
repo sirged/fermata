@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/setlist-walk.spec.js",
+  "count": 5,
+  "reason": "Walking a setlist steps over members that can't be opened and tells same-titled pieces apart."
+}

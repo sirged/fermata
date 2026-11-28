@@ -1,0 +1,28 @@
+# Personal data and runtime state: never part of an image.
+library/
+config/
+config-backup-*/
+**/*.pdf
+**/*.zip
+
+# Rebuilt inside the image's own build stage.
+web/node_modules/
+web/dist/
+web/public/alphatab/
+web/public/font/
+web/public/soundfont/
+
+# Tests and their output: the runtime stage copies server/ whole.
+server/tests/
+web/tests/
+web/test-fixtures/
+web/test-results/
+web/playwright-report/
+web/blob-report/
+
+# Hidden files at the root, and caches anywhere.
+.*
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/*.egg-info/

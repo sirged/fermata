@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/pdf-turn-takeover.spec.js",
+  "count": 5,
+  "reason": "Scrolling by hand during a page turn moves the page indicator to where the reader went."
+}

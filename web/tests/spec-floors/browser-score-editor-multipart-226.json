@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-editor-multipart-226.spec.js",
+  "count": 6,
+  "reason": "The editor refuses a multi-part transcription while the viewer still draws every part."
+}

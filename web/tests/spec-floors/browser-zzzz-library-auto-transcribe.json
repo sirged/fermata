@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/zzzz-library-auto-transcribe.spec.js",
+  "count": 6,
+  "reason": "Uploaded scores transcribe themselves, and a running pass is shown and not doubled."
+}

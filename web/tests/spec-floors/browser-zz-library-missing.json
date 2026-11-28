@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/zz-library-missing.spec.js",
+  "count": 3,
+  "reason": "A score whose file has gone is shown as missing, and scans report finding it again."
+}

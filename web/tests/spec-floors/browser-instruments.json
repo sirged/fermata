@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/instruments.spec.js",
+  "count": 19,
+  "reason": "Instrument presets load, the reference pitch moves every string, and strings sound at it."
+}

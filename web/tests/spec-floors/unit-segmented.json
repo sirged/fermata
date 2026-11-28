@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/segmented.spec.js",
+  "count": 6,
+  "reason": "Segmented controls move by arrow keys like a radio group."
+}

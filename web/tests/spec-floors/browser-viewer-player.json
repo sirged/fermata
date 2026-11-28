@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/viewer-player.spec.js",
+  "count": 10,
+  "reason": "The score player keeps playing through header edits and reloads when the file changes."
+}

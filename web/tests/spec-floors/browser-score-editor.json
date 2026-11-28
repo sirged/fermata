@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-editor.spec.js",
+  "count": 12,
+  "reason": "The note editor opens from the score, selects the clicked note and edits its fret."
+}

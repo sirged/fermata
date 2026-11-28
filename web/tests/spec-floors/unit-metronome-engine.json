@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/metronome-engine.spec.js",
+  "count": 21,
+  "reason": "The metronome engine turns modes and presets into a real click rate."
+}

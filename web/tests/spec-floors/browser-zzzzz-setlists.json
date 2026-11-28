@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/zzzzz-setlists.spec.js",
+  "count": 23,
+  "reason": "Setlists are created, filled, reordered and trimmed, and keep trashed members marked."
+}

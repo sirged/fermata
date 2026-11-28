@@ -1,0 +1,6 @@
+{
+  "file": "tests/browser/zzzzzzz-library-scan-poll.spec.js",
+  "count": 4,
+  "rootSkips": 1,
+  "reason": "The library notices scans it didn't start, survives a failed poll and shows unreadable files."
+}

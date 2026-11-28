@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-compare-analysis.spec.js",
+  "count": 5,
+  "reason": "The compare view states why a PDF couldn't be transcribed, with the staff counts it measured."
+}

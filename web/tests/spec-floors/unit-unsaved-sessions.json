@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/unsaved-sessions.spec.js",
+  "count": 7,
+  "reason": "Unsaved practice sessions are kept, pruned and counted until the server takes them."
+}

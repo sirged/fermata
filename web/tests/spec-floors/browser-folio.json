@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/folio.spec.js",
+  "count": 18,
+  "reason": "A score's tabs show their views, follow the URL and Back, and keep the practice timer running."
+}

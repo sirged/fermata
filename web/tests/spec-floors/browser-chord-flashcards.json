@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/chord-flashcards.spec.js",
+  "count": 24,
+  "reason": "Chord flashcards ask, grade, play the reference, keep to the chosen scope and log the session."
+}

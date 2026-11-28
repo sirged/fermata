@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/metronome-everywhere.spec.js",
+  "count": 24,
+  "reason": "The metronome page clicks for real, with adjustable tempo, subdivisions and accent."
+}

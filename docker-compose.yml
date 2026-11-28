@@ -1,0 +1,22 @@
+services:
+  fermata:
+    build:
+      context: .
+      # "dev" unless set, e.g. BUILD_COMMIT=$(git rev-parse --short HEAD)
+      #   BUILD_DATE=$(date -u +%Y-%m-%d) docker compose up --build -d
+      args:
+        BUILD_COMMIT: ${BUILD_COMMIT:-dev}
+        BUILD_DATE: ${BUILD_DATE:-dev}
+    container_name: fermata
+    # Files in both folders are written as this user (UID/GID from the
+    # environment or an .env file).
+    user: "${UID:-1000}:${GID:-1000}"
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./library:/data/library
+      - ./config:/data/config
+    restart: unless-stopped

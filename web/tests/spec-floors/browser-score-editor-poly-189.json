@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/score-editor-poly-189.spec.js",
+  "count": 3,
+  "reason": "Notes in every voice, including overlapping heads, can be selected in the editor."
+}

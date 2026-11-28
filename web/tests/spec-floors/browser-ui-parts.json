@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/ui-parts.spec.js",
+  "count": 11,
+  "reason": "The parts gallery draws every shared control in each look, and they behave as documented."
+}

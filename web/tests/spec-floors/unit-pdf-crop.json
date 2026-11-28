@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/pdf-crop.spec.js",
+  "count": 7,
+  "reason": "PDF crops cut the right box from turned and unturned pages."
+}

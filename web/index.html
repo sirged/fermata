@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-theme="practice">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <!-- --bg from src/styles/tokens.css, written out because the browser
+         reads this before any CSS; scripts/check-colours.mjs fails the build
+         if the two differ. It is the default theme's; lib/theme.js rewrites it
+         from the page's own --bg once another theme is on. -->
+    <meta name="theme-color" content="#14110e" />
+    <title>Fermata</title>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- The look last chosen on this device, put on before the first paint so
+         a light page never opens dark for a moment first. The server holds
+         the setting (lib/settings.svelte.js); this is only its local copy,
+         kept by lib/theme.js. Inline, because the app's own script runs too
+         late for this. -->
+    <script>
+      try {
+        var look = localStorage.getItem("fermata.theme");
+        if (look && /^[a-z]+$/.test(look)) document.documentElement.dataset.theme = look;
+      } catch (e) {
+        // storage blocked: the default look stands until the setting loads
+      }
+    </script>
+  </head>
+  <body>
+    <!-- The browser's own chrome in the same look. Here rather than in the
+         script above, because it reads the page's --bg, and a script in the
+         body runs only once the stylesheet before it has loaded. -->
+    <script>
+      try {
+        var bg = getComputedStyle(document.documentElement).getPropertyValue("--bg").trim();
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (bg && meta) meta.setAttribute("content", bg);
+      } catch (e) {
+        // the meta keeps the default look's colour until the app sets it
+      }
+    </script>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

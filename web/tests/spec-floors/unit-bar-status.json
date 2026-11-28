@@ -1,0 +1,5 @@
+{
+  "file": "tests/unit/bar-status.spec.js",
+  "count": 11,
+  "reason": "Each bar status has its own shape, name and colour, and unknown ones count as unchecked."
+}

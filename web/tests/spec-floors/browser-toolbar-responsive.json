@@ -1,0 +1,5 @@
+{
+  "file": "tests/browser/toolbar-responsive.spec.js",
+  "count": 23,
+  "reason": "The toolbar never clips or overflows, and every control is clickable at each width."
+}
